@@ -1,0 +1,6 @@
+{
+  "name": "Qorgau AI • Экибастуз",
+  "description": "ИИ-ассистент для проверки госзакупок и смет города Экибастуза на коррупционные риски",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
